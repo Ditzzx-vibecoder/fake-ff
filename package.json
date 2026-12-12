@@ -3,6 +3,10 @@
   "version": "1.0.3",
   "description": "Fake Free Fire lobby card generator",
   "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ditzzx-vibecoder/fake-ff.git"
+  },
   "engines": {
     "node": ">=20"
   },
